@@ -289,4 +289,5 @@ public class WebRepo
 
 Later we'll make dependency injection for this class.
 
+<sup>Also posted on [CodeProject](http://www.codeproject.com/Articles/1070289/Wheater-app-whith-MVVM-IoC-DI-and-API)</sup>
  
