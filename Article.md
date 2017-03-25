@@ -1,3 +1,5 @@
+**TL;DR**
+
 # Introduction
 
 I've made an application that works on Windows Universal 10 devices. It gives the forecast for several cities in this world by an API (application programming interface) from Yahoo. It contains the MVVM (model view view-model) pattern (more specific MVVM light library) and IoC (inversion​ of control) architectures. I use also SQLite (structured query language lite) database for storing the search results. But what are there? Here comes some information:
